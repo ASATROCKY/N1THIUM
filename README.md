@@ -2,7 +2,7 @@
 
 Compañero ligero de League of Legends para Windows 10 y 11 (64 bits). No se instala y no lleva publicidad.
 
-**[Descargar la última versión](https://github.com/foreverafailure/noth1ng/releases/latest/download/noth1ng-portable.zip)**, descomprimir la carpeta entera y abrir `noth1ng.exe`. Windows puede avisar porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
+**[Descargar la última versión](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-portable.zip)**, descomprimir la carpeta entera y abrir `noth1ng.exe`. Windows puede avisar porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
 
 - **Draft**: picks, baneo sugerido, runas y builds según los dos equipos, tu historial y tus notas contra cada rival.
 - **Al cargar**: elo, experiencia con el campeón y racha de los diez jugadores, y guía de línea por niveles.
