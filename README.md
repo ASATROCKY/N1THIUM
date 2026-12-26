@@ -13,7 +13,18 @@ Windows may show a warning because the program has no digital signature: "More i
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
 - **Afterwards**: match review, your progress and the patterns behind your wins and losses.
 
-Your settings, games and notes stay on your computer. The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player window and your scores, it asks OP.GG about the names in the match.
+## Privacy
+
+Your settings, match history and notes stay on your computer.
+
+To improve its recommendations, the app can send an anonymous summary after each game. It asks the first time you open it, with the option switched on; nothing is sent until you answer, and you can turn it off any time in Settings.
+
+- **Sent**: app version, language, patch, rank (no division or LP), game mode, your champion, lane and lane opponent's champion, result, length rounded to 5 minutes, CS per minute rounded to 0.5, laning deaths, build source, how the pick you made was rated, how many of the recommended core items you bought, how accurate the ultimate timer was, which widgets are on, and the type and location of app errors.
+- **Never sent**: your name, account, region, date, KDA, notes or other players' names. The server only adds the week, and doesn't store your IP address.
+
+The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player window and your scores, it asks OP.GG about the names in the match.
+
+## Riot
 
 Auto-accept, instalock, auto-ban and ragequeue automate the client and **Riot does not approve them**: they come turned off and are used at your own risk. The ally ultimate timer, which can be turned off, is a grey area.
 
