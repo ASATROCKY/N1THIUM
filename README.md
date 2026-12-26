@@ -11,7 +11,7 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Draft**: picks, suggested bans, runes and builds based on both teams, your history and your notes on each opponent.
 - **Loading screen**: rank, champion experience and streak of all ten players, plus a level-by-level lane guide.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
-- **Afterwards**: match review, your progress and the patterns behind your wins and losses.
+- **Afterwards**: match review, your progress, the patterns behind your wins and losses, and how you do with your duo partner.
 
 ## Privacy
 
