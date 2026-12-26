@@ -12,6 +12,7 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
 - **Afterwards**: match review, your progress, the patterns behind your wins and losses, and how you do with your duo partner.
+- **Community** (optional): your own profile, friends and search. People who have a profile and show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
 
@@ -21,6 +22,15 @@ To improve its recommendations, the app can send an anonymous summary after each
 
 - **Sent**: app version, language, patch, rank (no division or LP), game mode, your champion, lane and lane opponent's champion, result, length rounded to 5 minutes, CS per minute rounded to 0.5, laning deaths, build source, how the pick you made was rated, how many of the recommended core items you bought, how accurate the ultimate timer was, which widgets are on, and the type and location of app errors.
 - **Never sent**: your name, account, region, date, KDA, notes or other players' names. The server only adds the week, and doesn't store your IP address.
+
+### Community profiles
+
+Completely optional and separate from the anonymous summary: if you do not create a profile, none of this is sent.
+
+- **Stored**: your @name, what you write in your profile, your friends, requests, blocks and reports, and your LoL account only if you choose to show it. No email or password.
+- **Public**: anyone with a profile can see yours. Do not post personal details.
+- With a profile, the app asks the server once per match who else has one. That is not stored.
+- You can delete your profile and everything linked to it at any time.
 
 The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player list and your scores, it asks OP.GG about the names in the match.
 
