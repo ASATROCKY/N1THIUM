@@ -9,7 +9,7 @@ Prefer not to install anything? **[Download the portable version](https://github
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
 - **Draft**: picks, suggested bans, runes and builds based on both teams, your history and your notes on each opponent.
-- **Loading screen**: rank, champion experience and streak of all ten players, plus a level-by-level lane guide.
+- **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
 - **Afterwards**: match review, your progress, the patterns behind your wins and losses, and how you do with your duo partner.
 
@@ -22,7 +22,7 @@ To improve its recommendations, the app can send an anonymous summary after each
 - **Sent**: app version, language, patch, rank (no division or LP), game mode, your champion, lane and lane opponent's champion, result, length rounded to 5 minutes, CS per minute rounded to 0.5, laning deaths, build source, how the pick you made was rated, how many of the recommended core items you bought, how accurate the ultimate timer was, which widgets are on, and the type and location of app errors.
 - **Never sent**: your name, account, region, date, KDA, notes or other players' names. The server only adds the week, and doesn't store your IP address.
 
-The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player window and your scores, it asks OP.GG about the names in the match.
+The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player list and your scores, it asks OP.GG about the names in the match.
 
 ## Riot
 
