@@ -1,4 +1,4 @@
-# noth1ng app
+# Noth1ng App
 
 Compañero ligero de League of Legends para Windows 10 y 11 (64 bits). No se instala y no lleva publicidad.
 
