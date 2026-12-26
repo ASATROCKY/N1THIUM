@@ -12,7 +12,7 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
 - **Afterwards**: match review, your progress, the patterns behind your wins and losses, and how you do with your duo partner.
-- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Anyone with the app can search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
+- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
 
@@ -25,12 +25,12 @@ To improve its recommendations, the app can send an anonymous summary after each
 
 ### Community profiles
 
-Completely optional and separate from the anonymous summary. Without an account, nothing here is sent unless you search for someone or open a profile.
+Completely optional and separate from the anonymous summary. Without an account, nothing here is sent unless you open Players, search for someone or open a profile.
 
 - **Stored**: your @name, what you put in your profile (text, images, YouTube link), your friends, requests, blocks, reports and wall signatures, and your LoL account: name, region, a fingerprint that identifies it, and your rank and stats.
 - **Password**: it never leaves your PC. The app sends a derived key (PBKDF2) and the server stores only a hash of it. No email.
 - **LoL account**: required, taken from the open client, one per profile. It is reported by the app, not certified by Riot.
-- **Public**: anyone using the app can see your profile. You can hide your LoL account and stats, and limit your wall to friends. Do not post personal details.
+- **Public**: anyone using the app can see your profile. It also shows up in Players unless you turn that off in Edit. You can hide your LoL account and stats, and limit your wall to friends. Do not post personal details.
 - **Images**: shrunk on your PC and stripped of metadata before uploading. Others only see them after a moderator approves them.
 - With an account, the app asks the server once per match who else has one. That is not stored.
 - You can delete your profile and everything linked to it at any time.
