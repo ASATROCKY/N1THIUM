@@ -9,10 +9,11 @@ Prefer not to install anything? **[Download the portable version](https://github
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
 - **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes and your own colors.
-- **Draft**: picks, suggested bans, runes and builds based on both teams, your history and your notes on each opponent.
+- **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
+- **Builds and runes for each enemy team**: keystone, secondary runes, shards, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
-- **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
-- **Afterwards**: match review, your progress, the patterns behind your wins and losses, and how you do with your duo partner.
+- **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
+- **Afterwards**: match review, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
 - **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
