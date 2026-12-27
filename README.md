@@ -2,12 +2,13 @@
 
 A lightweight League of Legends companion for Windows 10 and 11 (64-bit). No ads, in English and Spanish.
 
-**[Download the installer](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click.
+**[Download the installer](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
 
 Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-portable.zip)**, extract the whole folder and open `noth1ng.exe`.
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
+- **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes and your own colors.
 - **Draft**: picks, suggested bans, runes and builds based on both teams, your history and your notes on each opponent.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Each widget can be turned off.
