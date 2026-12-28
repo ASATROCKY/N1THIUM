@@ -11,8 +11,11 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes and your own colors.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
 - **Builds and runes for each enemy team**: keystone, secondary runes, shards, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds.
+- **Tier list**: the current patch from S to D for each lane (ranked solo queue, Emerald and above), ARAM and ARAM Mayhem, and each champion's tier in champion select.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
+- **Skill order**: when you have a point to spend, a dotted outline marks the ability to level, with the order that works best against these opponents. No TAB needed, and it never levels anything for you.
+- **ARAM Mayhem**: a rating from S+ to D above each augment on offer, based on your champion, the enemies and the augments you already have.
 - **Afterwards**: match review, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
 - **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
@@ -40,8 +43,14 @@ Completely optional and separate from the anonymous summary. Without an account,
 
 The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player list and your scores, it asks OP.GG about the names in the match.
 
+Part of the ARAM Mayhem augment data comes from [arammayhem.com](https://arammayhem.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Support
+
+Noth1ng App is free. If it helps you and you'd like to chip in, you can do it on [Ko-fi](https://ko-fi.com/asatrocky).
+
 ## Riot
 
-Auto-accept, instalock, auto-ban and ragequeue automate the client and **Riot does not approve them**: they come turned off and are used at your own risk. The ally ultimate timer, which can be turned off, is a grey area.
+Auto-accept, instalock, auto-ban and ragequeue automate the client and **Riot does not approve them**: they come turned off and are used at your own risk. The ally ultimate timer, which can be turned off, is a grey area. Riot's rules don't mention the skill order marker; it can be turned off too.
 
 Noth1ng App isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and League of Legends are trademarks or registered trademarks of Riot Games, Inc.
