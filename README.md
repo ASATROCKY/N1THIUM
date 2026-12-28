@@ -12,13 +12,15 @@ Windows may show a warning because the program has no digital signature: "More i
 
 - **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes and your own colors.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
+- **Game plan**: who to watch out for, whether a short or long game suits your team, and how to fight. In champion select and on the overlay.
 - **Builds and runes for each enemy team**: keystone, secondary runes, shards, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds.
 - **Tier list**: the current patch from S+ to D, with win, pick and ban rates for each lane (Emerald and above) and ARAM, plus the ARAM Mayhem ranking, and each champion's tier in champion select.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
 - **Skill order**: when you have a point to spend, a dotted outline marks the ability to level, with the order that works best against these opponents. No TAB needed, and it never levels anything for you.
 - **ARAM Mayhem**: a rating from S+ to D above each augment on offer, based on your champion, the enemies and the augments you already have.
-- **Afterwards**: match review, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
+- **Afterwards**: match review with the three moments that decided the game, today's results and LP, how you do with each champion and against whom, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
+- **Look up any player**: rank, most played champions and latest matches, in any region and with LoL closed.
 - **Appear offline**: one click at the top of the window and your LoL friends see you as offline, with chat still working. Your status message is hidden too and comes back when you do. It uses the Riot Client's own appear-offline option, so you don't flash online when you queue or enter a game, and it stays on even if you close the app. With LoL closed, **Invisible → Open**, in the list of features, starts it that way. People in your lobby or game still see you.
 - **Low-resource mode**: for modest PCs. Every feature keeps working: animations go away and, in game, the app gives way to the game. It can also close the LoL window while you play, which frees about 1 GB, using LoL's own settings. It puts them back when you turn the mode off.
 - **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10 and see who is online or in game. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
@@ -47,7 +49,7 @@ Completely optional and separate from the anonymous summary. Without an account,
 - You can delete your profile and everything linked to it at any time.
 - **Profiles created in 1.7** need a password and a linked LoL account. They stay hidden until their owner finishes.
 
-The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player list and your scores, it asks OP.GG about the names in the match. Downloaded statistics are kept on your disk for a few days so the app opens faster. New versions are checked on GitHub, or on our server if GitHub does not answer.
+The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistics sources. For the player list and your scores, it asks OP.GG about the names in the match; when you look up a player, about the name you type. Downloaded statistics are kept on your disk for a few days so the app opens faster. New versions are checked on GitHub, or on our server if GitHub does not answer.
 
 Part of the ARAM Mayhem augment data comes from [arammayhem.com](https://arammayhem.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
