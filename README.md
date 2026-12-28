@@ -17,6 +17,7 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Skill order**: when you have a point to spend, a dotted outline marks the ability to level, with the order that works best against these opponents. No TAB needed, and it never levels anything for you.
 - **ARAM Mayhem**: a rating from S+ to D above each augment on offer, based on your champion, the enemies and the augments you already have.
 - **Afterwards**: match review, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
+- **Appear offline**: one click at the top of the window and your LoL friends see you as offline, with chat still working. Your status message is hidden too and comes back when you do. The app has to stay open, you may show for a few seconds when the client starts, and people in your lobby or game still see you.
 - **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10 and see who is online or in game. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
