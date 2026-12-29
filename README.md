@@ -10,13 +10,14 @@ Prefer not to install anything? **[Download the portable version](https://github
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
-- **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes and your own colors.
+- **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Ten themes, your own colors and seven icons to choose from.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
 - **Game plan**: who to watch out for, whether a short or long game suits your team, and how to fight. In champion select and on the overlay.
 - **Builds and runes for each enemy team**: keystone, secondary runes, shards, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds.
 - **Tier list**: the current patch from S+ to D, with win, pick and ban rates for each lane (Emerald and above) and ARAM, plus the ARAM Mayhem ranking, and each champion's tier in champion select.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
+- **Support upgrade**: when you complete the support item quest, the overlay tells you which upgrade to pick and why, based on your champion and the game. No TAB needed.
 - **Skill order**: when you have a point to spend, a dotted outline marks the ability to level, with the order that works best against these opponents. No TAB needed, and it never levels anything for you.
 - **Your champion's choices**: next to the build, Kayn's form and what to upgrade on Kha'Zix, Kai'Sa and Viktor, plus an estimate of the damage Karthus's R would deal.
 - **ARAM Mayhem**: a rating from S+ to D above each augment on offer, based on your champion, the enemies and the augments you already have.
@@ -24,11 +25,11 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Look up any player**: rank, most played champions and latest matches, in any region and with LoL closed.
 - **Appear offline**: one click at the top of the window and your LoL friends see you as offline, with chat still working. Your status message is hidden too and comes back when you do. It uses the Riot Client's own appear-offline option, so you don't flash online when you queue or enter a game, and it stays on even if you close the app. With LoL closed, **Invisible → Open**, in the list of features, starts it that way. People in your lobby or game still see you.
 - **Low-resource mode**: for modest PCs. Every feature keeps working: animations go away and, in game, the app gives way to the game. It can also close the LoL window while you play, which frees about 1 GB, using LoL's own settings. It puts them back when you turn the mode off.
-- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10, share your games, feature one on your profile, comment on a wall with a match and see who is online or in game. **Activity** shows your friends' matches as soon as they end, with all ten players, plus their rank-ups and statuses. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
+- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10, share your games, feature one on your profile, comment on a wall with a match, tag friends with @, browse their match history and see who is online or in game. You can link several LoL accounts to the same profile. **Activity** shows your friends' matches as soon as they end, with all ten players, plus their rank-ups and statuses. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
 
-Your settings, match history and notes stay on your computer.
+Your settings, match history and notes stay on your computer. **Erase data**, in Settings, clears everything the app has saved there and stops showing you your old messages and Activity. The other people in those chats keep theirs.
 
 To improve its recommendations, the app can send an anonymous summary after each game. It asks the first time you open it, with the option switched on; nothing is sent until you answer, and you can turn it off any time in Settings.
 
@@ -39,10 +40,10 @@ To improve its recommendations, the app can send an anonymous summary after each
 
 Completely optional and separate from the anonymous summary. Without an account, nothing here is sent unless you open Players, search for someone or open a profile.
 
-- **Stored**: your @name, what you put in your profile (text, images, YouTube link), your friends, requests, blocks, reports and wall signatures, when you were last connected, the games you choose to share or feature (champion, result, KDA, CS, rating, mode, length, date and highlights), and your LoL account: name, region, a fingerprint that identifies it, and your rank and stats.
-- **Activity**: with an account, when a match ends your friends see your result and all ten players, with their names and stats, plus your rank-ups. This is **on by default**, unless you were hiding your LoL account, and you can turn it off in Community > Activity, which also deletes what was already there. Nothing is shared while you are invisible or appearing offline. It is deleted after 14 days, but your friends can forward your result to walls, friends or groups, and those copies last as long as the post or message.
+- **Stored**: your @name, what you put in your profile (text, images, YouTube link), your friends, requests, blocks, reports and wall signatures, when you were last connected, the games you choose to share or feature (champion, result, KDA, CS, rating, mode, length, date and highlights), and your LoL accounts: name, region and a fingerprint that identifies each one, plus your rank and stats.
+- **Activity**: with an account, when a match ends your friends see your result and all ten players, with their names and stats, plus your rank-ups. This is **on by default**, unless you were hiding your LoL account, and you can turn it off in Community > Activity, which also deletes what was already there. Nothing is shared while you are invisible or appearing offline. It is deleted from our server after 30 days. Your friends' apps keep a copy of what they saw on their own PCs, and they can forward your result to walls, friends or groups, where it lasts as long as the post or message.
 - **Password**: it never leaves your PC. The app sends a derived key (PBKDF2) and the server stores only a hash of it. No email.
-- **LoL account**: required, taken from the open client, one per profile. It is reported by the app, not certified by Riot.
+- **LoL account**: required, taken from the open client. You can link several to one profile; the app asks before adding each one. It is reported by the app, not certified by Riot.
 - **Public**: anyone using the app can see your profile. It also shows up in Players unless you turn that off in Edit. You can hide your LoL account and stats, and limit your wall to friends. Do not post personal details.
 - **Images**: shrunk on your PC and stripped of metadata before uploading. Others only see them after a moderator approves them.
 - With an account, the app asks the server once per match who else has one. That is not stored.
