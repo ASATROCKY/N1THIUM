@@ -4,9 +4,9 @@
 
 A lightweight League of Legends companion for Windows 10 and 11 (64-bit). No ads, in English and Spanish.
 
-**[Download the installer](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/noth1ng-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
+**[Download the installer](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/N1THIUM-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
 
-Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/noth1ng-portable.zip)**, extract the whole folder and open `noth1ng.exe`.
+Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/N1THIUM-portable.zip)**, extract the whole folder and open `N1THIUM.exe`.
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
@@ -18,12 +18,13 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
 - **Skill order**: when you have a point to spend, a dotted outline marks the ability to level, with the order that works best against these opponents. No TAB needed, and it never levels anything for you.
+- **Your champion's choices**: next to the build, Kayn's form and what to upgrade on Kha'Zix, Kai'Sa and Viktor, plus an estimate of the damage Karthus's R would deal.
 - **ARAM Mayhem**: a rating from S+ to D above each augment on offer, based on your champion, the enemies and the augments you already have.
-- **Afterwards**: match review with the three moments that decided the game, today's results and LP, how you do with each champion and against whom, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
+- **Afterwards**: match review with the three moments that decided the game, today's results and LP, how you do with each champion and against whom, the mistakes you repeat most, a goal for each game, your progress, the patterns behind your wins and losses, how you do with your duo partner, and what the patch changed for your champions. The last account you used stays available without opening LoL.
 - **Look up any player**: rank, most played champions and latest matches, in any region and with LoL closed.
 - **Appear offline**: one click at the top of the window and your LoL friends see you as offline, with chat still working. Your status message is hidden too and comes back when you do. It uses the Riot Client's own appear-offline option, so you don't flash online when you queue or enter a game, and it stays on even if you close the app. With LoL closed, **Invisible → Open**, in the list of features, starts it that way. People in your lobby or game still see you.
 - **Low-resource mode**: for modest PCs. Every feature keeps working: animations go away and, in game, the app gives way to the game. It can also close the LoL window while you play, which frees about 1 GB, using LoL's own settings. It puts them back when you turn the mode off.
-- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10 and see who is online or in game. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
+- **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10, share your games, feature one on your profile and see who is online or in game. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
 ## Privacy
 
@@ -38,7 +39,7 @@ To improve its recommendations, the app can send an anonymous summary after each
 
 Completely optional and separate from the anonymous summary. Without an account, nothing here is sent unless you open Players, search for someone or open a profile.
 
-- **Stored**: your @name, what you put in your profile (text, images, YouTube link), your friends, requests, blocks, reports and wall signatures, when you were last connected, and your LoL account: name, region, a fingerprint that identifies it, and your rank and stats.
+- **Stored**: your @name, what you put in your profile (text, images, YouTube link), your friends, requests, blocks, reports and wall signatures, when you were last connected, the games you choose to share or feature (champion, result, KDA, CS, rating, mode, length, date and highlights), and your LoL account: name, region, a fingerprint that identifies it, and your rank and stats.
 - **Password**: it never leaves your PC. The app sends a derived key (PBKDF2) and the server stores only a hash of it. No email.
 - **LoL account**: required, taken from the open client, one per profile. It is reported by the app, not certified by Riot.
 - **Public**: anyone using the app can see your profile. It also shows up in Players unless you turn that off in Edit. You can hide your LoL account and stats, and limit your wall to friends. Do not post personal details.
