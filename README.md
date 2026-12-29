@@ -1,12 +1,12 @@
-<img src="logo.png" width="112" alt="Noth1ng App logo">
+<img src="logo.png" width="112" alt="N1THIUM App logo">
 
-# Noth1ng App
+# N1THIUM App
 
 A lightweight League of Legends companion for Windows 10 and 11 (64-bit). No ads, in English and Spanish.
 
-**[Download the installer](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
+**[Download the installer](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/noth1ng-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
 
-Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/noth1ng/releases/latest/download/noth1ng-portable.zip)**, extract the whole folder and open `noth1ng.exe`.
+Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/noth1ng-portable.zip)**, extract the whole folder and open `noth1ng.exe`.
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
@@ -55,10 +55,10 @@ Part of the ARAM Mayhem augment data comes from [arammayhem.com](https://arammay
 
 ## Support
 
-Noth1ng App is free. If it helps you and you'd like to chip in, you can do it on [Ko-fi](https://ko-fi.com/asatrocky).
+N1THIUM App is free. If it helps you and you'd like to chip in, you can do it on [Ko-fi](https://ko-fi.com/asatrocky).
 
 ## Riot
 
 Auto-accept, instalock, auto-ban and ragequeue automate the client and **Riot does not approve them**: they come turned off and are used at your own risk. The ally ultimate timer, which can be turned off, is a grey area. Riot's rules don't mention the skill order marker; it can be turned off too.
 
-Noth1ng App isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and League of Legends are trademarks or registered trademarks of Riot Games, Inc.
+N1THIUM App isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and League of Legends are trademarks or registered trademarks of Riot Games, Inc.
