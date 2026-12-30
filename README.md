@@ -45,6 +45,11 @@ Windows may show a warning because the program has no digital signature: "More i
 - **Low-resource mode**: for modest PCs. Every feature keeps working: animations go away and, in game, the app gives way to the game. It can also close the LoL window while you play, which frees about 1 GB, using LoL's own settings. It puts them back when you turn the mode off.
 - **Community** (optional): your own profile page with cover, images, intro video, stats and a wall your friends can sign. Message your friends, create groups of up to 10, share your games, feature one on your profile, comment on a wall with a match, tag friends with @, browse their match history and see who is online or in game. You can link several LoL accounts to the same profile. **Activity** shows your friends' matches as soon as they end, with all ten players, plus their rank-ups and statuses, and says which LoL account each one happened on. Anyone with the app can browse Players, search and view profiles. People with an account who show their LoL account get a badge in your loading screen and match history.
 
+## Guides
+
+- [What to build against the enemy team](https://asatrocky.github.io/N1THIUM/what-to-build-against-enemy-team.html) ([en español](https://asatrocky.github.io/N1THIUM/es/que-comprar-segun-el-equipo-rival.html))
+- [LoL apps without Overwolf: how to choose one](https://asatrocky.github.io/N1THIUM/lol-apps-without-overwolf.html) ([en español](https://asatrocky.github.io/N1THIUM/es/apps-de-lol-sin-overwolf.html))
+
 ## Privacy
 
 This is the detail of what the app does with your data. See also the [privacy policy](PRIVACY.md) and the [Community rules](RULES.md), in English and Spanish.
