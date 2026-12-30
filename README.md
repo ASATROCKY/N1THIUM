@@ -10,6 +10,8 @@ Prefer not to install anything? **[Download the portable version](https://github
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
+**[Join the Discord](https://discord.gg/nBZWtxa6Hs)** for new versions, help and ideas, in English and Spanish.
+
 - **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Three home screens, fourteen themes, your own colors and seven icons to choose from.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
 - **Game plan**: who to watch out for, whether a short or long game suits your team, and how to fight. In champion select and on the overlay.
@@ -57,6 +59,8 @@ The app queries OP.GG, Lolalytics, Blitz, Riot's public data and other statistic
 Part of the ARAM Mayhem augment data comes from [arammayhem.com](https://arammayhem.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Support
+
+Questions, bugs or ideas? Ask on [Discord](https://discord.gg/nBZWtxa6Hs).
 
 N1THIUM App is free. If it helps you and you'd like to chip in, you can do it on [Ko-fi](https://ko-fi.com/asatrocky).
 
