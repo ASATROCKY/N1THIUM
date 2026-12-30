@@ -10,6 +10,8 @@ Prefer not to install anything? **[Download the portable version](https://github
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
+**[Website](https://asatrocky.github.io/N1THIUM/)** ([en español](https://asatrocky.github.io/N1THIUM/es/))
+
 **[Join the Discord](https://discord.gg/nBZWtxa6Hs)** for new versions, help and ideas, in English and Spanish.
 
 **[Watch the 40-second video](https://www.tiktok.com/@n1thium/video/7724979931507117319)** ([en español](https://www.tiktok.com/@n1thium/video/7724979606998109448))
