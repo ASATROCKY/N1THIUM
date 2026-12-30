@@ -10,10 +10,10 @@ Prefer not to install anything? **[Download the portable version](https://github
 
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
-- **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Three home screens, ten themes, your own colors and seven icons to choose from.
+- **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Three home screens, fourteen themes, your own colors and seven icons to choose from.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
 - **Game plan**: who to watch out for, whether a short or long game suits your team, and how to fight. In champion select and on the overlay.
-- **Builds and runes for each enemy team**: keystone, secondary runes, shards, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds. The item page you import comes first in the shop: it replaces the ones from other apps for that champion, and the ones you made yourself are set aside and come back when you import another champion (one made for every champion stays set aside).
+- **Builds and runes for each enemy team**: keystone, secondary runes, shards, summoner spells, boots and items picked against the champions you face, next to the usual OP.GG, Lolalytics and Blitz builds. The item page you import comes first in the shop: it replaces the ones from other apps for that champion, and the ones you made yourself are set aside and come back when you import another champion (one made for every champion stays set aside).
 - **Tier list**: the current patch from S+ to D, with win, pick and ban rates for each lane (Emerald and above) and ARAM, plus the ARAM Mayhem ranking, and each champion's tier in champion select. Next to it, what the patch changed, with your champions first.
 - **Loading screen**: hold TAB to see all ten players in the overlay, with live rank, season and champion win rate, KDA, recent games, streaks, duos and off-role players. A level-by-level lane guide opens too.
 - **In game** (holding TAB): gold, CS per minute, kill participation, what to buy and your allies' ultimates. Your next items change with the game: who is ahead, what the enemies build and how much they heal. Each widget can be turned off.
