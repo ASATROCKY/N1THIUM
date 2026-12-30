@@ -12,7 +12,7 @@ Windows may show a warning because the program has no digital signature: "More i
 
 **[Join the Discord](https://discord.gg/nBZWtxa6Hs)** for new versions, help and ideas, in English and Spanish.
 
-**[Watch the 40-second video](https://www.tiktok.com/@n1thium/video/7724978578407902482)** ([en español](https://www.tiktok.com/@n1thium/video/7724978279051971858))
+**[Watch the 40-second video](https://www.tiktok.com/@n1thium/video/7724979931507117319)** ([en español](https://www.tiktok.com/@n1thium/video/7724979606998109448))
 
 ![Champion select: runes, spells and items chosen against the enemy team, with a game plan](img/draft.jpg)
 
