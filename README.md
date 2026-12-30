@@ -2,7 +2,7 @@
 
 # N1THIUM App
 
-A lightweight League of Legends companion for Windows 10 and 11 (64-bit). No ads, in English and Spanish.
+**Free, lightweight League of Legends companion for Windows 10 and 11 (64-bit).** Builds and runes chosen against the enemy team, an in-game overlay and match reviews, in a download of about 2 MB. No ads, in English and Spanish.
 
 **[Download the installer](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/N1THIUM-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
 
@@ -11,6 +11,18 @@ Prefer not to install anything? **[Download the portable version](https://github
 Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
 **[Join the Discord](https://discord.gg/nBZWtxa6Hs)** for new versions, help and ideas, in English and Spanish.
+
+![Champion select: runes, spells and items chosen against the enemy team, with a game plan](img/draft.jpg)
+
+![In game, holding TAB: gold difference, CS per minute, kill participation and what to buy next](img/overlay.jpg)
+
+<details><summary>Tier list</summary>
+
+![Tier list for the current patch, by lane](img/tier.jpg)
+
+</details>
+
+## What it does
 
 - **Two modes**: a full window with everything in view, or a compact one to keep next to the client. Three home screens, fourteen themes, your own colors and seven icons to choose from.
 - **Draft**: picks and suggested bans based on both teams, your history and your notes on each opponent.
