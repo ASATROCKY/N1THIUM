@@ -31,6 +31,8 @@ Windows may show a warning because the program has no digital signature: "More i
 
 ## Privacy
 
+This is the detail of what the app does with your data. See also the [privacy policy](PRIVACY.md) and the [Community rules](RULES.md), in English and Spanish.
+
 Your settings, match history and notes stay on your computer. **Erase data**, in Settings, clears everything the app has saved there and stops showing you your old messages and Activity. The other people in those chats keep theirs.
 
 To improve its recommendations, the app can send an anonymous summary after each game. It asks the first time you open it, with the option switched on; nothing is sent until you answer, and you can turn it off any time in Settings.
