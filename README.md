@@ -6,9 +6,11 @@
 
 **[Download the installer](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/N1THIUM-setup.exe)**: it installs just for your user, needs no administrator rights and updates in one click. The first time you open it, a one-minute introduction sets up your language, window mode, Flash key and preferences.
 
+**[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9PDK6WP32GCC)**: signed by Microsoft, so Windows shows no warning, and it updates by itself. New versions reach the Store a few days later.
+
 Prefer not to install anything? **[Download the portable version](https://github.com/ASATROCKY/N1THIUM/releases/latest/download/N1THIUM-portable.zip)**, extract the whole folder and open `N1THIUM.exe`.
 
-Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
+With the downloads from this page, Windows may show a warning because the program has no digital signature: "More info" → "Run anyway".
 
 **[Website](https://asatrocky.github.io/N1THIUM/)** ([en español](https://asatrocky.github.io/N1THIUM/es/))
 
